@@ -1,0 +1,40 @@
+/* Foliquire reading theme, adapted from the Claude entry in awesome-design-md.
+   https://getdesign.md/claude/design-md */
+html:root {
+  --bg:#faf9f5; --sheet:#fffefa; --side:#f3f1eb; --wash:#eeeae2; --hover:#ece8df;
+  --ink:#141413; --body:#3d3d3a; --sub:#696760; --stroke:#e6dfd8; --strong:#d4cdc2;
+  --accent:#964327; --primary:#a64e32; --pressed:#893e26; --selected:#f7e7dc;
+  --select-line:#d7a48e; --focus:#cc785c; --green:#41644d; --mint:#e1ebdf;
+  --blue:#516579; --sky:#e6ebef; --danger:#a33128;
+  --shade:0 1px 2px #37291b08; --float:0 10px 30px #37291b12,0 1px 3px #37291b0c;
+}
+html:root[data-theme=dark] {
+  --bg:#262624; --sheet:#30302d; --side:#20201e; --wash:#1c1c1a; --hover:#393834;
+  --ink:#faf9f5; --body:#e4e1d9; --sub:#bcb8ae; --stroke:#41403b; --strong:#585650;
+  --accent:#f2a98c; --primary:#a64e32; --pressed:#934329; --selected:#49332a;
+  --select-line:#93604c; --focus:#f2a98c; --green:#b7d5ad; --mint:#2b4134;
+  --blue:#bdd1df; --sky:#35414a; --danger:#ffa093;
+  --shade:none; --float:0 10px 30px #0003;
+}
+body :focus-visible {outline:2px solid var(--focus);outline-offset:3px}
+body .brand {font:600 23px/1 Georgia,serif;letter-spacing:-.8px}
+body .brand b {color:inherit;font-weight:inherit}
+body .label-row h2 {font-size:11px;font-weight:600;letter-spacing:1.25px;text-transform:uppercase}
+body .btn[data-variant=primary] {box-shadow:none;border-radius:9px}
+body .btn[data-variant=primary]:hover {background:var(--pressed);box-shadow:none}
+body .document.btn:not([aria-pressed=true]),body .prompts .btn,body .box {background:var(--sheet)}
+body .document.btn[aria-pressed=true] {box-shadow:inset 3px 0 var(--focus)}
+body .prompts .btn:hover {background:var(--selected);box-shadow:none}
+body .book-art {background:center/contain no-repeat url('/reading.svg')}
+body .book-art > * {visibility:hidden}
+body .bubble {border-radius:16px;background:var(--hover);color:var(--ink)}
+body .answer .prose {font:normal 18px/1.65 Georgia,serif;color:var(--body)}
+body .prose pre {background:#282724;color:#faf9f5;font:14px/1.6 ui-monospace,monospace}
+body .btn.cite {border-radius:6px;font-weight:550}
+body .box {border-radius:16px;box-shadow:0 3px 12px #37291b08}
+body .preview img {box-shadow:0 2px 10px #3929171f}
+body dialog::backdrop {background:#17151166}
+@media (max-width:600px) {
+  body .answer .prose {font-size:17px}
+  body .brand {font-size:21px}
+}

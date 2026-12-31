@@ -1,0 +1,52 @@
+.account-screen,.account-bar {font:14px/1.55 Inter,"Segoe UI",sans-serif;color:#252523}
+.account-screen {height:100dvh;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);overflow:auto;background:#faf9f5;color-scheme:light}
+.account-art {position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:96px 28px 52px;border-radius:20px;margin:16px 0 16px 16px;background:#eee9df;color:#252523}
+.account-brand {position:absolute;top:36px;left:8%;display:flex;gap:11px;align-items:center;font:600 26px Georgia,serif;letter-spacing:-.8px}
+.reading {width:min(90%,470px,48vh);margin-bottom:0}
+.account-caption,.account-card h1,.workspace .welcome h1 {font:normal clamp(32px,3.1vw,52px)/1.1 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+.account-art p {color:#635c53;max-width:340px;margin:15px 0 0;text-wrap:balance}
+.account-card {width:min(78%,380px);margin:auto;padding:48px 0}
+.account-card p {color:#67655f;margin:12px 0 34px}
+.account-card label {display:block;margin:20px 0 7px;font-size:14px;font-weight:500}
+.account-card input {display:block;box-sizing:border-box;width:100%;background:white;color:#252523;font:400 16px/1.5 Inter,sans-serif;padding:12px 14px;border:1px solid #cfc9be;border-radius:10px}
+.account-card input:focus,.account-card button:focus-visible {outline:3px solid #f3d7c9;border-color:#a9583e}
+.account-card small {display:block;margin-top:5px;color:#67655f;font-size:12px}
+.password-field {position:relative}
+.password-field input {padding-right:68px}
+.password-field button {position:absolute;right:0;inset-block:0;padding:0 15px;font-size:13px}
+.account-card button,.account-bar button {color:#974329;font-weight:600;cursor:pointer}
+.account-card button:hover,.account-bar button:hover {text-decoration:underline}
+.account-card button:disabled,.account-bar button:disabled {opacity:.6;cursor:wait}
+.account-card button[type=submit] {width:100%;margin:26px 0 22px;background:#a64e32;color:white;border-radius:10px;padding:14px;transition:background .2s}
+.account-card button[type=submit]:hover {background:#863d28;text-decoration:none}
+.account-card footer {text-align:center;color:#67655f}
+.account-card footer button {padding:6px}
+.account-card [role=alert]:not(:empty) {margin-top:14px;color:#ad1841}
+.account-bar {box-sizing:border-box;height:42px;display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:0 20px;background:var(--side);color:var(--sub);border-bottom:1px solid var(--stroke);font-size:13px}
+.account-bar span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.account-bar button {flex:none;color:var(--accent);border-left:1px solid var(--stroke);padding-left:16px}
+.account-bar + #root .workspace {height:calc(100dvh - 42px)}
+.workspace .welcome h1 {font-size:clamp(31px,3vw,44px)}
+.workspace .welcome p {max-width:370px;text-wrap:pretty}
+.workspace .prompts .btn {border-radius:14px;box-shadow:none}
+.workspace .welcome .drop {border-radius:16px;background:var(--sheet);border-color:var(--select-line)}
+.workspace .welcome .drop:hover {background:var(--hover)}
+.workspace .box:focus-within {border-color:var(--accent);box-shadow:0 0 0 3px var(--selected)}
+.workspace .answer {line-height:1.75}
+@media(max-width:760px) {
+ .account-screen {display:flex;flex-direction:column}
+ .account-art {flex:none;flex-direction:row;justify-content:space-between;padding:0 6%;margin:10px;border-radius:14px;height:clamp(80px,14dvh,114px)}
+ .account-brand {position:static}
+ .reading {width:auto;height:94%;margin:0}
+ .account-caption,.account-art p {display:none}
+ .account-card {width:min(87%,400px);padding:32px 0}
+ .account-card p {margin-bottom:24px}
+ .account-card h1 {font-size:36px}
+ .account-bar {padding:0 14px}
+}
+@media(max-height:680px) {
+ .workspace .welcome h1 {font-size:27px}
+ .account-card {padding-block:24px}
+ .account-card label {margin-top:13px}
+}
+@media(max-width:345px) {.reading {max-width:42%}}

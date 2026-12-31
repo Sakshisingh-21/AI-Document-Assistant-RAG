@@ -1,0 +1,218 @@
+[
+  {
+    "question": "What is the Harbor workshop workshop capacity?",
+    "answer": "42 seats",
+    "page": 1,
+    "evidence": "The Harbor workshop workshop capacity is 42 seats."
+  },
+  {
+    "question": "What is the Harbor workshop opening month?",
+    "answer": "March",
+    "page": 1,
+    "evidence": "The Harbor workshop opening month is March."
+  },
+  {
+    "question": "What is the Harbor workshop facilitator?",
+    "answer": "Nia Reed",
+    "page": 1,
+    "evidence": "The Harbor workshop facilitator is Nia Reed."
+  },
+  {
+    "question": "What is the Moss exhibit exhibit budget?",
+    "answer": "730 credits",
+    "page": 2,
+    "evidence": "The Moss exhibit exhibit budget is 730 credits."
+  },
+  {
+    "question": "What is the Moss exhibit gallery number?",
+    "answer": "14",
+    "page": 2,
+    "evidence": "The Moss exhibit gallery number is 14."
+  },
+  {
+    "question": "What is the Moss exhibit curator?",
+    "answer": "Dev Hale",
+    "page": 2,
+    "evidence": "The Moss exhibit curator is Dev Hale."
+  },
+  {
+    "question": "What is the River shuttle shuttle color?",
+    "answer": "amber",
+    "page": 3,
+    "evidence": "The River shuttle shuttle color is amber."
+  },
+  {
+    "question": "What is the River shuttle departure time?",
+    "answer": "08:25",
+    "page": 3,
+    "evidence": "The River shuttle departure time is 08:25."
+  },
+  {
+    "question": "What is the River shuttle pier name?",
+    "answer": "South Jetty",
+    "page": 3,
+    "evidence": "The River shuttle pier name is South Jetty."
+  },
+  {
+    "question": "What is the Orchid lab lab temperature?",
+    "answer": "22 degrees",
+    "page": 4,
+    "evidence": "The Orchid lab lab temperature is 22 degrees."
+  },
+  {
+    "question": "What is the Orchid lab humidity target?",
+    "answer": "68 percent",
+    "page": 4,
+    "evidence": "The Orchid lab humidity target is 68 percent."
+  },
+  {
+    "question": "What is the Orchid lab research lead?",
+    "answer": "Ari Quill",
+    "page": 4,
+    "evidence": "The Orchid lab research lead is Ari Quill."
+  },
+  {
+    "question": "What is the Cedar library loan duration?",
+    "answer": "17 days",
+    "page": 5,
+    "evidence": "The Cedar library loan duration is 17 days."
+  },
+  {
+    "question": "What is the Cedar library archive code?",
+    "answer": "CL-52",
+    "page": 5,
+    "evidence": "The Cedar library archive code is CL-52."
+  },
+  {
+    "question": "What is the Cedar library shelf count?",
+    "answer": "83",
+    "page": 5,
+    "evidence": "The Cedar library shelf count is 83."
+  },
+  {
+    "question": "What is the Aurora roof panel count?",
+    "answer": "54",
+    "page": 6,
+    "evidence": "The Aurora roof panel count is 54."
+  },
+  {
+    "question": "What is the Aurora roof battery capacity?",
+    "answer": "230 kWh",
+    "page": 6,
+    "evidence": "The Aurora roof battery capacity is 230 kWh."
+  },
+  {
+    "question": "What is the Aurora roof inspector?",
+    "answer": "Ivy Sol",
+    "page": 6,
+    "evidence": "The Aurora roof inspector is Ivy Sol."
+  },
+  {
+    "question": "What is the Slate market stall fee?",
+    "answer": "27 credits",
+    "page": 7,
+    "evidence": "The Slate market stall fee is 27 credits."
+  },
+  {
+    "question": "What is the Slate market market day?",
+    "answer": "Tuesday",
+    "page": 7,
+    "evidence": "The Slate market market day is Tuesday."
+  },
+  {
+    "question": "What is the Slate market vendor limit?",
+    "answer": "61",
+    "page": 7,
+    "evidence": "The Slate market vendor limit is 61."
+  },
+  {
+    "question": "What is the Finch trail trail length?",
+    "answer": "9 kilometers",
+    "page": 8,
+    "evidence": "The Finch trail trail length is 9 kilometers."
+  },
+  {
+    "question": "What is the Finch trail marker color?",
+    "answer": "teal",
+    "page": 8,
+    "evidence": "The Finch trail marker color is teal."
+  },
+  {
+    "question": "What is the Finch trail trailhead?",
+    "answer": "Briar Bend",
+    "page": 8,
+    "evidence": "The Finch trail trailhead is Briar Bend."
+  },
+  {
+    "question": "What is the Pebble cafe signature drink?",
+    "answer": "plum tea",
+    "page": 9,
+    "evidence": "The Pebble cafe signature drink is plum tea."
+  },
+  {
+    "question": "What is the Pebble cafe closing time?",
+    "answer": "19:10",
+    "page": 9,
+    "evidence": "The Pebble cafe closing time is 19:10."
+  },
+  {
+    "question": "What is the Pebble cafe manager?",
+    "answer": "Uma Gray",
+    "page": 9,
+    "evidence": "The Pebble cafe manager is Uma Gray."
+  },
+  {
+    "question": "What is the Willow theater ticket price?",
+    "answer": "18 credits",
+    "page": 10,
+    "evidence": "The Willow theater ticket price is 18 credits."
+  },
+  {
+    "question": "What is the Willow theater stage width?",
+    "answer": "11 meters",
+    "page": 10,
+    "evidence": "The Willow theater stage width is 11 meters."
+  },
+  {
+    "question": "What is the Willow theater director?",
+    "answer": "Bo Lynn",
+    "page": 10,
+    "evidence": "The Willow theater director is Bo Lynn."
+  },
+  {
+    "question": "Who designed the district?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  },
+  {
+    "question": "What is the shuttle fare?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  },
+  {
+    "question": "Is the cafe open on Sundays?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  },
+  {
+    "question": "What year was Kestrel founded?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  },
+  {
+    "question": "What is the postcode?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  },
+  {
+    "question": "Who supplies the batteries?",
+    "answer": null,
+    "page": null,
+    "evidence": null
+  }
+]

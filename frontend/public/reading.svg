@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" fill="none">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#de9471"/><stop offset="1" stop-color="#ffe0ad"/></linearGradient>
+  <linearGradient id="paper"><stop stop-color="#fffdf1"/><stop offset=".82" stop-color="#f5ede7"/><stop offset="1" stop-color="#c8ad8c"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#b69b83"/><stop offset=".3" stop-color="#f4e6cf"/><stop offset="1" stop-color="#fff8ec"/></linearGradient>
+  <clipPath id="window"><path d="M115 378V229a205 205 0 0 1 410 0v149Z"/></clipPath>
+  <path id="leaf" d="M320 435Q228 356 36 388L120 263Q239 241 320 299Z"/>
+ </defs>
+ <g clip-path="url(#window)">
+  <path fill="url(#sky)" d="M110 0h420v380H110z"/>
+  <circle cx="369" cy="169" r="57" fill="#fff5d6"/>
+  <path d="M82 257 220 163l82 55 44-29 43 27 91-63 80 78v132H82Z" fill="#c77350"/>
+  <path d="M90 184q79 6 178 74 33 28 95-9l162-63v154H90" fill="#984633"/>
+  <path d="M95 223q107-9 224 85 99-79 215-85v150H95" fill="#52332c"/>
+  <path stroke="#33251e" stroke-width="3" stroke-linecap="round" d="M224 119q10-3 16 5 1-9 12-13m11-20q7-1 10 4 2-6 9-7m-9 47q7 0 10 4 3-6 9-7"/>
+ </g>
+ <path stroke="#a46d54" opacity=".4" d="M98 307v-78a222 222 0 0 1 444 0v78"/>
+ <path d="M14 425Q193 397 320 469q127-72 306-44l-91-137H105Z" fill="#372521" stroke="#b78261" stroke-width="4"/>
+ <g fill="#d2b89b" stroke="#7f5440" stroke-width="1.6">
+  <use href="#leaf" y="26"/><use href="#leaf" y="18"/><use href="#leaf" y="10"/>
+  <g transform="translate(640) scale(-1 1)"><use href="#leaf" y="26"/><use href="#leaf" y="18"/><use href="#leaf" y="10"/></g>
+ </g>
+ <use href="#leaf" fill="url(#paper)"/><use href="#leaf" transform="translate(640) scale(-1 1)" fill="url(#shade)"/>
+ <path d="M95 350q117-16 195 30M108 330q100-14 182 28M122 310q86-12 168 26M136 291q80-9 154 24M351 378q64-38 188-30M351 356q67-35 177-27M351 334q72-31 166-24M351 314q82-30 154-22" stroke="#b79e80" stroke-width="3"/>
+ <path d="M367 368q48-25 117-25" stroke="#ffbc6d" stroke-width="13" opacity=".8"/>
+ <path d="M455 366q30-4 52-2l59 126-41-17-22 34Z" fill="#c34e29"/>
+</svg>

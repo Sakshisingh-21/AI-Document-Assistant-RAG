@@ -1,0 +1,28 @@
+{
+  "name": "foliquire",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node api.test.mjs && node ui.test.mjs",
+    "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch --noImplicitReturns && node lint.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "lucide-react": "0.539.0",
+    "framer-motion": "12.43.0",
+    "marked": "17.0.1",
+    "@fontsource-variable/inter": "5.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.12",
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.9",
+    "tailwindcss": "4.1.12",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}
