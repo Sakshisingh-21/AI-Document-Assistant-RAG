@@ -1,4 +1,4 @@
-# DocuMind AI
+# Foliquire
 
 A local PDF workspace with separate accounts, local retrieval, extractive question answering, summaries and page previews. The application needs no model API key. Internet access is needed to install dependencies and download model weights. Keep the Ollama endpoint local.
 
